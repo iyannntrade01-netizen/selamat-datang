@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  font-family: Arial, sans-serif;
+}
+
+.marquee-container {
+  width: 100vw; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-animate {
+  font-size: 28px;
+  font-weight: bold;
+  color: #006400; /* Hijau Gelap */
+  animation: blink 3s infinite;
+  white-space: nowrap;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+</style>
+</head>
+<body>
+<div class="marquee-container">
+  <div class="text-animate">SELAMAT DATANG DI DASHBOARD RIAN ANDRIAN</div>
+</div>
+</body>
+</html>
